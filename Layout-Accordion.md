@@ -4,7 +4,11 @@ For use this:
 1. Import and register bbpl.
 ```
 from . import bbpl
-bbpl.register()
+def register():
+    bbpl.register()
+
+def unregister():
+    bbpl.unregister()
 ```
 
 2. Create a child class of BBPL_UI_ExpendSection from bbpl.blender_layout.layout_expend_section and register the child class.
