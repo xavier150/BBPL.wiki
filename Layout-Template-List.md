@@ -1,7 +1,11 @@
 1. Import and register bbpl.
 ```
 from . import bbpl
-bbpl.register()
+def register():
+    bbpl.register()
+
+def unregister():
+    bbpl.unregister()
 ```
 
 2. Create a child class of BBPL_UI_TemplateItem, BBPL_UI_TemplateItemDraw and BBPL_UI_TemplateList from bbpl.blender_layout.layout_template_list.  
