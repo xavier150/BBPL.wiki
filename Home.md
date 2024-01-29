@@ -1,12 +1,12 @@
 # Wiki
-- [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)
+- [Home](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki)
 ### UI
-- [Layout Extent Sections](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki) //TODO
-- [Layout Template List](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki) //TODO
-- [Layout Extent Sections](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki) //TODO
+- [Layout Extent Sections](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki) //TODO
+- [Layout Template List](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki) //TODO
+- [Layout Extent Sections](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki) //TODO
 ### Rig/Skin
-- [Rig Backward Compatibility](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki) //TODO
+- [Rig Backward Compatibility](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki) //TODO
 ### Addon managemet
-- [Property Backward Compatibility](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki) //TODO
+- [Property Backward Compatibility](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki) //TODO
 ### Additional Information
-- [Support](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Support) <3 //TODO
+- [Support](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki) <3 //TODO
