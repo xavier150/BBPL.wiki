@@ -11,28 +11,18 @@ def unregister():
     bbpl.unregister()
 ```
 
-2. Create a child class of BBPL_UI_ExpendSection from bbpl.blender_layout.layout_expend_section and register the child class.
+2. Create and register and accordion pointer using add_ui_accordion() from bbpl.blender_layout.layout_accordion.
 ```
-from .bbpl.blender_layout.layout_expend_section.types import (
-        BBPL_UI_ExpendSection,
-        )
-
-class MyAddon_UI_ExpendSection(BBPL_UI_ExpendSection):
-    pass
-
-bpy.utils.register_class(BFU_UI_ExpendSection)
+def register():
+    bpy.types.Scene.my_accordion_pointer = bbpl.blender_layout.layout_accordion.add_ui_accordion(name="My Accordion ")
 ```
 
-2. Create a pointer of your child class and add an name.
+3. Add your accordion pointer in a draw function.
+And use is_expend() to check if the accordion is open or not.
 ```
-bpy.types.Scene.bfu_object_properties_expanded = bpy.props.PointerProperty(type=MyAddon_UI_ExpendSection, name="Object Properties")
-```
-
-3. Use draw(layout: bpy.types.UILayout) for draw the section button and is_expend() to check if the section is open.
-```
-scene.bfu_nomenclature_properties_expanded.draw(layout)
-if scene.bfu_nomenclature_properties_expanded.is_expend():
-    # The data to show when is expend
+scene.my_accordion_pointer .draw(layout)
+if scene.my_accordion_pointer .is_expend():
+    pass # Data to show when is expend...
 ```
 Here the result in my addon [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons):
   
