@@ -14,12 +14,9 @@ def unregister():
         - BBPL_UI_TemplateItemDraw manage how the item should draw.
 In your TemplateList class you need set your Item Class and Draw Item Class.
 ```
-from .bbpl.blender_layout.layout_template_list.types import (
-        BBPL_UI_TemplateItem,
-        BBPL_UI_TemplateItemDraw,
-        BBPL_UI_TemplateList,
-        )
-
+BBPL_UI_TemplateItem = bbpl.blender_layout.layout_template_list.types.create_template_item_class()
+BBPL_UI_TemplateItemDraw = bbpl.blender_layout.layout_template_list.types.create_template_item_draw_class()
+BPL_UI_TemplateList = bbpl.blender_layout.layout_template_list.types.create_template_list_class()
 
 
 class MyAddon_UI_TemplateItem(BBPL_UI_TemplateItem): # Item class (bpy.types.PropertyGroup)
