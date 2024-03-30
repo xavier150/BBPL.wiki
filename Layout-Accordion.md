@@ -21,7 +21,7 @@ def register():
 And use is_expend() to check if the accordion is open or not.
 ```
 scene.my_accordion_pointer .draw(layout)
-if scene.my_accordion_pointer .is_expend():
+if scene.my_accordion_pointer.is_expend():
     pass # Data to show when is expend...
 ```
 Here the result in my addon [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons):
