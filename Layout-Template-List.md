@@ -8,21 +8,21 @@ def unregister():
     bbpl.unregister()
 ```
 
-2. Create a child class of BBPL_UI_TemplateItem, BBPL_UI_TemplateItemDraw and BBPL_UI_TemplateList from bbpl.blender_layout.layout_template_list.  
+2. Create a child class of BBPL_UI_TemplateItem, BBPL_UL_TemplateItemDraw and BBPL_UI_TemplateList from bbpl.blender_layout.layout_template_list.  
         - BBPL_UI_TemplateList manage the list and actions.  
         - BBPL_UI_TemplateItem manage the item and content.  
-        - BBPL_UI_TemplateItemDraw manage how the item should draw.
+        - BBPL_UL_TemplateItemDraw manage how the item should draw.
 In your TemplateList class you need set your Item Class and Draw Item Class.
 ```
 BBPL_UI_TemplateItem = bbpl.blender_layout.layout_template_list.types.create_template_item_class()
-BBPL_UI_TemplateItemDraw = bbpl.blender_layout.layout_template_list.types.create_template_item_draw_class()
-BBPL_UI_TemplateList = bbpl.blender_layout.layout_template_list.types.create_template_list_class(BBPL_UI_TemplateItem, BBPL_UI_TemplateItemDraw)
+BBPL_UL_TemplateItemDraw = bbpl.blender_layout.layout_template_list.types.create_template_item_draw_class()
+BBPL_UI_TemplateList = bbpl.blender_layout.layout_template_list.types.create_template_list_class(BBPL_UI_TemplateItem, BBPL_UL_TemplateItemDraw)
 
 
 class MyAddon_UI_TemplateItem(BBPL_UI_TemplateItem): # Item class (bpy.types.PropertyGroup)
     pass
 
-class MyAddon_UI_TemplateItemDraw(BBPL_UI_TemplateItemDraw): # Draw Item class (bpy.types.UIList)
+class MyAddon_UI_TemplateItemDraw(BBPL_UL_TemplateItemDraw): # Draw Item class (bpy.types.UIList)
     pass
 
 class MyAddon_UI_TemplateList(BBPL_UI_TemplateList): # Template List class
@@ -66,7 +66,7 @@ class MyAddon_UI_TemplateItem(BBPL_UI_TemplateItem): # Your Item class
 6. Edit your Draw Item Class following bpy.types.UIList API. [Basic UIList Example](https://docs.blender.org/api/current/bpy.types.UIList.html)
 ```
 # Example
-class MyAddon_UI_TemplateItemDraw(BBPL_UI_TemplateItemDraw): # Your Draw Item class
+class MyAddon_UI_TemplateItemDraw(BBPL_UL_TemplateItemDraw): # Your Draw Item class
     def draw_item(self, context, layout, data, item, icon, active_data, active_propname, index):
 
         prop_line = layout
