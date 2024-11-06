@@ -27,7 +27,7 @@ class MyAddon_UI_TemplateItemDraw(BBPL_UL_TemplateItemDraw): # Draw Item class (
 
 class MyAddon_UI_TemplateList(BBPL_UI_TemplateList): # Template List class
     template_collection: bpy.props.CollectionProperty(type=MyAddon_UI_TemplateItem)
-    template_collection_uilist_class: bpy.props.StringProperty(default = "MyAddon_UI_TemplateItemDraw")
+    template_collection_uilist_class_name = "MyAddon_UI_TemplateItemDraw"
 ```
 
 3. register the childs class and create a pointer of your TemplateList class.
