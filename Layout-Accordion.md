@@ -3,7 +3,7 @@
 ## How use
 
 1. Import and register bbpl.
-```
+``` py
 from . import bbpl
 def register():
     bbpl.register()
@@ -13,7 +13,7 @@ def unregister():
 ```
 
 2. Create and register and accordion pointer using add_ui_accordion() from bbpl.blender_layout.layout_accordion.
-```
+``` py
 def register():
     bpy.types.Scene.my_accordion_pointer = bbpl.blender_layout.layout_accordion.add_ui_accordion(name="My Accordion ")
 ```
@@ -21,15 +21,17 @@ def register():
 3. Add your accordion pointer in a draw function.
 And use is_expend() to check if the accordion is open or not.  
 You can also check if panel property is valid to know if the accordion is open or not.
-```
-header, panel = scene.my_accordion_pointer.draw(layout)
+``` py
+accordion = bbpl.blender_layout.layout_accordion.get_accordion(scene, "my_accordion_pointer")
+header, panel = accordion.draw(layout)
 if scene.my_accordion_pointer.is_expend():
     panel.label(text=Data to showed here when is expend.)
 ```
 
 Or you can also check if panel property is valid to know if the accordion is open or not.
-```
-header, panel = scene.my_accordion_pointer.draw(layout)
+``` py
+accordion = bbpl.blender_layout.layout_accordion.get_accordion(scene, "my_accordion_pointer")
+header, panel = accordion.draw(layout)
 if panel:
     panel.label(text=Data to showed here when is expend.)
 ```
