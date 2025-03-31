@@ -1,7 +1,7 @@
 This page is still in progress...
 
 1. Import and register bbpl.
-```
+```py
 from . import bbpl
 def register():
     bbpl.register()
@@ -10,7 +10,7 @@ def unregister():
     bbpl.unregister()
 ```
 2. Add your documentation buttons in a draw dunction.
-```
+```py
 from .bbpl.blender_layout import layout_doc_button
 
 def draw(self, context):
