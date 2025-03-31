@@ -1,5 +1,5 @@
 1. Import and register bbpl.
-```
+```py
 from . import bbpl
 def register():
     bbpl.register()
@@ -13,7 +13,7 @@ def unregister():
         - BBPL_UI_TemplateItem manage the item and content.  
         - BBPL_UL_TemplateItemDraw manage how the item should draw.
 In your TemplateList class you need set your Item Class and Draw Item Class.
-```
+```py
 BBPL_UI_TemplateItem = bbpl.blender_layout.layout_template_list.types.create_template_item_class()
 BBPL_UL_TemplateItemDraw = bbpl.blender_layout.layout_template_list.types.create_template_item_draw_class()
 BBPL_UI_TemplateList = bbpl.blender_layout.layout_template_list.types.create_template_list_class(BBPL_UI_TemplateItem, BBPL_UL_TemplateItemDraw)
@@ -31,7 +31,7 @@ class MyAddon_UI_TemplateList(BBPL_UI_TemplateList): # Template List class
 ```
 
 3. register the childs class and create a pointer of your TemplateList class.
-```
+```py
 bpy.utils.register_class(MyAddon_UI_TemplateItem)
 bpy.utils.register_class(MyAddon_UI_TemplateItemDraw)
 bpy.utils.register_class(MyAddon_UI_TemplateList) # Need be register after Item and Draw Item.
@@ -40,7 +40,7 @@ bpy.types.Scene.my_properties_list = bpy.props.PointerProperty(type=MyAddon_UI_T
 ```
 
 You can now use draw(layout: bpy.types.UILayout) on your list for draw in the UI  
-```
+```py
 my_properties_list.draw(layout)
 ```
 
@@ -48,7 +48,7 @@ Here the result:
 ![Layout Template List](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/assets/7216958/fd498044-eb73-4da7-a413-1aa096f4ba77)
 
 4. Edit your Item Class like an bpy.types.PropertyGroup for add the content and property you need.
-```
+```py
 # Example
 class MyAddon_UI_TemplateItem(BBPL_UI_TemplateItem): # Your Item class
     use: bpy.props.BoolProperty(
@@ -64,7 +64,7 @@ class MyAddon_UI_TemplateItem(BBPL_UI_TemplateItem): # Your Item class
 ```
 
 6. Edit your Draw Item Class following bpy.types.UIList API. [Basic UIList Example](https://docs.blender.org/api/current/bpy.types.UIList.html)
-```
+```py
 # Example
 class MyAddon_UI_TemplateItemDraw(BBPL_UL_TemplateItemDraw): # Your Draw Item class
     def draw_item(self, context, layout, data, item, icon, active_data, active_propname, index):
