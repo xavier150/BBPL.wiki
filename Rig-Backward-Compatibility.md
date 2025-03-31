@@ -1,11 +1,11 @@
 1. Import and register bbpl.
-```
+```py
 from . import bbpl
 bbpl.register()
 ```
 
 2. Create a new class RigActionUpdater.
-```
+```py
 my_rig_updater = bbpl.backward_compatibility.RigActionUpdater()
 ```
 bbpl.backward_compatibility.RigActionUpdater.update_action_curve_data_path()  
@@ -21,7 +21,7 @@ bbpl.backward_compatibility.RigActionUpdater.print_update_log()
 Print a log of the number of FCurves updated and removed.
 
 3 You can now use this function for update tour actions. Here an example
-```
+```py
 def Invert_old_rig_neck_callback(action, fcurve, data_path):
     if fcurve.array_index == 0: #X
         for keyframe_point in fcurve.keyframe_points:
