@@ -1,5 +1,8 @@
 ![image](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/assets/7216958/5be147d6-2081-4874-98a4-0aeceb65dc1e)
 
+A simple Accordion you can expand or collapse with UI inside.
+Work on older versions of Blender with all UI types.
+
 ## How use
 
 1. Import and register bbpl.
@@ -42,6 +45,9 @@ Here the result in my addon [Blender For Unreal Engine](https://github.com/xavie
   
 ![Layout Extent Sections](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/assets/7216958/7fceb7a9-2c33-47dc-b9d0-6e53229aebf6)
 
+That work too in nodes UI.  
+![image](https://github.com/user-attachments/assets/52aea26a-bcd5-4a16-a339-e98e6344dc0c)
+
 ### Detail
 
 In internal accordion now use `panel_prop()` in Blender 4.1 and new versions.  
@@ -52,3 +58,4 @@ Before 4.1
 
 Now in version 4.1 and newer versions  
 ![image](https://github.com/user-attachments/assets/8dffe15d-759e-4589-8888-a3ef7e54e18c)
+
