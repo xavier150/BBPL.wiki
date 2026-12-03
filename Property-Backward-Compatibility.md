@@ -1,6 +1,6 @@
-1. Import and register bbpl.
+This page is still in progress. The updater is available from its module:
 ```py
-from . import bbpl
-bbpl.register()
+from .bbpl.backward_compatibility import data_variable_updater
+
+updater = data_variable_updater.DataVariableUpdater()
 ```
-2.In progress...

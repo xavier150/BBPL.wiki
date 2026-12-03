@@ -1,12 +1,12 @@
 # Wiki
-- [Home](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki)
+- [Home](Home)
 ### UI
-- [Layout Accordion](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki/Layout-Accordion)
-- [Layout Template List](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki/Layout-Template-List)
-- [Layout Documentation Button](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki/Layout-Documentation-Button)
+- [Layout Accordion](Layout-Accordion)
+- [Layout Template List](Layout-Template-List)
+- [Layout Documentation Button](Layout-Documentation-Button)
 ### Rig/Skin
-- [Rig Backward Compatibility](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki/Rig-Backward-Compatibility)
+- [Rig Backward Compatibility](Rig-Backward-Compatibility)
 ### Addon managemet
-- [Property Backward Compatibility](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki/Property-Backward-Compatibility)
+- [Property Backward Compatibility](Property-Backward-Compatibility)
 ### Additional Information
-- [Support](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/wiki/Support) <3
+- [Support](Support) <3

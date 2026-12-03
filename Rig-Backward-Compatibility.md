@@ -1,26 +1,28 @@
-1. Import and register bbpl.
+1. Import BBPL's action updater module.
 ```py
+import bpy
 from . import bbpl
-bbpl.register()
+from .bbpl.backward_compatibility import rig_action_updater
 ```
 
-2. Create a new class RigActionUpdater.
+2. Create an instance of `RigActionUpdater`.
 ```py
-my_rig_updater = bbpl.backward_compatibility.RigActionUpdater()
+my_rig_updater = rig_action_updater.RigActionUpdater()
 ```
-bbpl.backward_compatibility.RigActionUpdater.update_action_curve_data_path()  
+`rig_action_updater.RigActionUpdater.update_action_curve_data_path()`
 Update the data paths of FCurves in a given action by replacing old data paths with a new one.
 
-bbpl.backward_compatibility.RigActionUpdater.remove_action_curve_by_data_path()  
+`rig_action_updater.RigActionUpdater.remove_action_curve_by_data_path()`
 Remove FCurves from a given action based on specified data paths.  
 
-bbpl.backward_compatibility.RigActionUpdater.edit_action_curve()  
+`rig_action_updater.RigActionUpdater.edit_action_curve()`
 Edit FCurves in a given action based on specified data paths using a custom callback function.  
 
-bbpl.backward_compatibility.RigActionUpdater.print_update_log()  
+`rig_action_updater.RigActionUpdater.print_update_log()`
 Print a log of the number of FCurves updated and removed.
 
-3 You can now use this function for update tour actions. Here an example
+3. Example of updating actions. This modifies all actions in the file; back up
+your file and restrict the actions and paths to your own rig before running it.
 ```py
 def Invert_old_rig_neck_callback(action, fcurve, data_path):
     if fcurve.array_index == 0: #X
@@ -35,10 +37,7 @@ def update_rig_backward_compatibility():
 
     print("Start update_rig_backward_compatibility")
 
-    scene = bpy.context.scene
-
-
-    my_rig_updater = bbpl.backward_compatibility.RigActionUpdater()
+    my_rig_updater = rig_action_updater.RigActionUpdater()
     for action in bpy.data.actions:
 
         ## Follow controllers rename
@@ -65,4 +64,4 @@ def update_rig_backward_compatibility():
 
 update_rig_backward_compatibility()
 ```
-![image](https://github.com/xavier150/BleuRavenBlenderPythonLibrary/assets/7216958/98213b7e-2f1d-4a07-b461-65d02af45737)
+![image](images/rig_backward_compatibility.png)
