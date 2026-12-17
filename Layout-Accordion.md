@@ -1,4 +1,4 @@
-![image](images/layout_accordion.png)
+![image](images/layout_accordion.webp)
 
 A simple Accordion you can expand or collapse with UI inside.
 Work on older versions of Blender with all UI types.
@@ -53,10 +53,10 @@ Existing F-Curves are not removed automatically.
 
 Here the result in my addon [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons):
   
-![Layout Extent Sections](images/layout_accordion_example.gif)
+![Layout Extent Sections](images/layout_accordion_example.webp)
 
 That work too in nodes UI.  
-![image](images/layout_accordion_nodes.png)
+![image](images/layout_accordion_nodes.webp)
 
 ### Detail
 
@@ -64,8 +64,8 @@ The accordion uses `panel_prop()` in UI regions on Blender 4.1 and newer.
 Other regions and earlier versions use the fallback layout.
 
 Before 4.1  
-![image](images/layout_accordion_before_4_1.png)
+![image](images/layout_accordion_before_4_1.webp)
 
 Now in version 4.1 and newer versions  
-![image](images/layout_accordion_4_1_plus.png)
+![image](images/layout_accordion_4_1_plus.webp)
 

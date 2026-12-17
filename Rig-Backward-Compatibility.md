@@ -64,4 +64,4 @@ def update_rig_backward_compatibility():
 
 update_rig_backward_compatibility()
 ```
-![image](images/rig_backward_compatibility.png)
+![image](images/rig_backward_compatibility.webp)

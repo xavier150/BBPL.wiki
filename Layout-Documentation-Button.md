@@ -22,4 +22,4 @@ def draw(self, context):
 ```
 
 result:  
-![image](images/layout_documentation_button.png)
+![image](images/layout_documentation_button.webp)

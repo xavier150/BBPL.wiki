@@ -56,7 +56,7 @@ Draw the list in a panel's `draw(self, context)` method:
 context.scene.my_properties_list.draw(self.layout)
 ```
 
-![Layout Template List](images/layout_template_list.gif)
+![Layout Template List](images/layout_template_list.webp)
 
 The default drawer displays the index and the item's `use` and `name`
 properties. To customize it, replace the drawer class above with:
@@ -101,7 +101,7 @@ Categories are a display overlay: `get_item_category()` returns a string for
 each item. Items with the same string are grouped; an empty string puts an
 item at the root.
 
-![Layout Template List Categories](images/layout_template_list_categories.png)
+![Layout Template List Categories](images/layout_template_list_categories.webp)
 
 Before registering the list from the setup example, enable categories and
 provide a function returning the item's category:
